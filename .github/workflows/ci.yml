@@ -25,7 +25,7 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v6.2.0
+        uses: gradle/actions/setup-gradle@v6.3.0
 
       # Pre-build coal-fabric.jar. The Fabric adapter projects declare
       # modLocalRuntime(projects.libraries.coal.coalFabric), which Loom reads
@@ -64,7 +64,7 @@ jobs:
           java-version: 21
 
       - name: Set up Gradle
-        uses: gradle/actions/setup-gradle@v6.2.0
+        uses: gradle/actions/setup-gradle@v6.3.0
 
       # Pre-build coal-fabric.jar. The Fabric adapter projects declare
       # modLocalRuntime(projects.libraries.coal.coalFabric), which Loom reads
